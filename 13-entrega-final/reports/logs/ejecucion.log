@@ -1,0 +1,19 @@
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts params=None
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/1
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/50
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/100
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/0
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/101
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts/99999
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/posts params={'userId': 1}
+2026-12-01 10:28:07 [INFO    ] PostsClient - POST https://jsonplaceholder.typicode.com/posts
+2026-12-01 10:28:07 [INFO    ] PostsClient - POST https://jsonplaceholder.typicode.com/posts
+2026-12-01 10:28:07 [INFO    ] PostsClient - PUT https://jsonplaceholder.typicode.com/posts/1
+2026-12-01 10:28:07 [INFO    ] PostsClient - DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-12-01 10:28:07 [INFO    ] PostsClient - GET https://jsonplaceholder.typicode.com/users/1
+2026-12-01 10:28:08 [INFO    ] PostsClient - POST https://jsonplaceholder.typicode.com/posts
+2026-12-01 10:28:08 [INFO    ] conftest - Iniciando test: test_agregar_producto_al_carrito
+2026-12-01 10:28:08 [WARNING ] selenium.webdriver.common.selenium_manager - There was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache
+2026-12-01 10:28:08 [WARNING ] selenium.webdriver.common.selenium_manager - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-12-01 10:28:42 [INFO    ] conftest - Iniciando test: test_remover_producto_del_carrito
+2026-12-01 10:28:42 [WARNING ] selenium.webdriver.common.selenium_manager - There was an error managing chromedriver (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)); using driver found in the cache
